@@ -1,0 +1,11 @@
+#Unit should be stated as unitName (Symbol in equation) (Unit)
+#unit
+
+force (F) (F)
+mass (m) (Kg)
+acceleration (a) (ms-1)
+velocity (v) (ms-2)
+kineticenergy (Ek) (J)
+#equation
+force = mass * acceleration
+kineticenergy = 1/2*mass*velocity**2
